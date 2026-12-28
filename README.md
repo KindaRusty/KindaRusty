@@ -140,7 +140,7 @@ A web app that predicts traffic flow from real Melbourne sensor data (SCATS, Oct
 | ------------- | -------------------------------------- |
 | 🇻🇳 Vietnamese | Native                                 |
 | 🇺🇸 English    | Proficient (6.5 IELTS or 120 Duolingo) |
-| 🇯🇵 Japanese   | Learning (Currently N5 aiming for N4)  |
+| 🇯🇵 Japanese   | Learning (Currently N4 waiting for test result)  |
 
 ---
 
